@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word Guess Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f4;
+    }
+    #puzzle {
+      margin: 20px;
+      font-size: 2rem;
+      letter-spacing: 10px;
+    }
+    .puzzleBox {
+      display: inline-block;
+      width: 30px;
+      border-bottom: 2px solid #333;
+      margin: 5px;
+      text-align: center;
+    }
+    #letters {
+      margin: 20px;
+    }
+    .letterBox {
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      margin: 5px;
+      border: 1px solid #333;
+      cursor: pointer;
+      line-height: 30px;
+      background: #fff;
+    }
+    .usedBox {
+      background: #ccc;
+      color: #666;
+      cursor: default;
+    }
+    #score {
+      margin: 20px;
+      font-weight: bold;
+    }
+    #startGame {
+      padding: 10px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Word Guess Game</h1>
+  <button id="startGame">Start Game</button>
+  <div id="puzzle"></div>
+  <div id="letters"></div>
+  <div id="score"></div>
+
+  <script src="hangman.js"></script>
+</body>
+</html>
